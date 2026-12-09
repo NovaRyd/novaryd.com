@@ -55,6 +55,107 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
     <link rel="manifest" href="/assets/site.webmanifest">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://novaryd.com/#organization",
+          "name": "NovaRyd",
+          "legalName": "NovaRyd Private Limited",
+          "foundingDate": "2025-05-20",
+          "founder": {
+            "@type": "Person",
+            "name": "Pavan Pal",
+            "jobTitle": "Founder and CEO"
+          },
+          "url": "https://novaryd.com/",
+          "logo": "https://novaryd.com/assets/NovaRyd_Logo.webp",
+          "description": "Electric auto-rickshaw ride-hailing and illuminated mobile out-of-home (OOH) transit advertising platform operating in Mumbai, Maharashtra, India.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Mumbai", "addressCountry": "IN" },
+            { "@type": "Place", "name": "Bandra, Mumbai" },
+            { "@type": "Place", "name": "Bandra Kurla Complex (BKC), Mumbai" },
+            { "@type": "Place", "name": "Chembur, Mumbai" },
+            { "@type": "Place", "name": "Kurla, Mumbai" },
+            { "@type": "Place", "name": "Ghatkopar, Mumbai" }
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "ads@novaryd.com",
+              "telephone": "+91-70877-19201",
+              "areaServed": "IN",
+              "availableLanguage": ["en", "hi", "mr"]
+            },
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "support@novaryd.com",
+              "areaServed": "IN",
+              "availableLanguage": ["en", "hi", "mr"]
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/company/novaryd",
+            "https://www.instagram.com/novaryd_/",
+            "https://x.com/NovaRyd_",
+            "https://www.facebook.com/share/1BLsX41mnA/",
+            "https://share.google/iMhbfVpS2C9AJ4w0M",
+            "https://apps.apple.com/in/app/novaryd/id6752864065",
+            "https://play.google.com/store/apps/details?id=com.novaryd.novaryd"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Where does NovaRyd operate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "NovaRyd is piloting electric auto-rickshaw rides in Mumbai. Coverage expands as the fleet grows — check the app for live pickup availability."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I book a ride?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Download the NovaRyd app, enter pickup and drop locations, review the fare estimate, then confirm. Track your e-rickshaw and pay in-app or as shown at checkout."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if I need a refund or to cancel?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "See the Refund & Cancellation Policy at https://novaryd.com/refunds/ or email support@novaryd.com."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I delete my account?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Follow the steps on https://novaryd.com/delete-account.html or contact support@novaryd.com."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
     
     <style>
         html {
