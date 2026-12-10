@@ -1,0 +1,177 @@
+{
+  "$comment": "Single source of truth for NovaRyd advertising prices, fleet stats and contacts. Edit this file, then run: node scripts/build-ad-data.mjs",
+  "updatedAt": "2026-12-09",
+  "company": {
+    "legalName": "NovaRyd Private Limited",
+    "brandName": "NovaRyd",
+    "incorporated": "2025-05-20",
+    "commercialLaunch": "2026-07-16",
+    "founder": "Pavan Pal",
+    "headquarters": "Mumbai, Maharashtra, India",
+    "website": "https://novaryd.com",
+    "googleBusinessProfile": "https://share.google/iMhbfVpS2C9AJ4w0M",
+    "googleBusinessProfileCanonical": null
+  },
+  "contact": {
+    "adsEmail": "ads@novaryd.com",
+    "adsPhoneDisplay": "+91 70877 19201",
+    "adsPhoneE164": "+917087719201",
+    "supportEmail": "support@novaryd.com"
+  },
+  "coverage": {
+    "areas": [
+      "Bandra",
+      "Bandra Kurla Complex (BKC)",
+      "Chembur",
+      "Kurla",
+      "Ghatkopar"
+    ],
+    "confirmedWithOps": true
+  },
+  "pricing": {
+    "status": "introductory",
+    "notice": "These are introductory rates offered during NovaRyd's initial commercial advertising phase. They are expected to increase as the fleet and advertising network expand. Current rates are subject to availability and final quotation.",
+    "includes": [
+      "Standard advertisement printing",
+      "Installation"
+    ],
+    "currency": "INR",
+    "unit": "per vehicle per month",
+    "positions": [
+      {
+        "id": "right-exterior",
+        "name": "Right exterior panel",
+        "widthCm": 40,
+        "heightCm": 80,
+        "priceMonthly": 4500
+      },
+      {
+        "id": "left-exterior",
+        "name": "Left exterior panel",
+        "widthCm": 40,
+        "heightCm": 80,
+        "priceMonthly": 4500
+      },
+      {
+        "id": "rear-exterior",
+        "name": "Rear exterior panel",
+        "widthCm": 70,
+        "heightCm": 90,
+        "priceMonthly": 7000
+      },
+      {
+        "id": "interior-behind-driver",
+        "name": "Interior panel behind driver",
+        "widthCm": 80,
+        "heightCm": 40,
+        "priceMonthly": 1500
+      }
+    ],
+    "commercialTerms": {
+      "minimumDurationMonths": 1,
+      "minimumPanels": 1,
+      "singleAndMultiVehicle": true,
+      "customPackages": true,
+      "agencyPartnerships": true
+    }
+  },
+  "fleet": {
+    "statsAsOf": "2026-12",
+    "activeElectricAutoRickshaws": 4,
+    "electrificationPercent": 100,
+    "positionsPerVehicle": 4,
+    "totalPositions": 16,
+    "avgDailyKmPerVehicle": 160,
+    "monthlyKmPerVehicle": 4800,
+    "combinedDailyKm": 640,
+    "combinedMonthlyKm": 19200,
+    "operatingHoursPerDay": 10,
+    "operatingDaysPerWeek": 7,
+    "kmNote": "Vehicle kilometres are an operational coverage metric, not a measure of advertising impressions. Monthly figures use a 30-day month."
+  },
+  "measurement": [
+    {
+      "capability": "GPS vehicle tracking",
+      "availability": "Available"
+    },
+    {
+      "capability": "GPS route heatmaps",
+      "availability": "Available upon request"
+    },
+    {
+      "capability": "Geographic coverage reporting",
+      "availability": "Available upon request"
+    },
+    {
+      "capability": "Photographic proof of installation",
+      "availability": "Available"
+    },
+    {
+      "capability": "Weekly photographic campaign reports",
+      "availability": "Available upon request"
+    },
+    {
+      "capability": "QR-code engagement tracking",
+      "availability": "Available"
+    },
+    {
+      "capability": "Geographic campaign targeting",
+      "availability": "Within operational areas"
+    }
+  ],
+  "pilotMilestones": {
+    "asOf": "2026-10",
+    "historicalOnly": true,
+    "completedRides": 2788,
+    "registeredRiderAccounts": 974,
+    "repeatRiderRatePercent": 36,
+    "monthlyRideGrowthPercentAugToOct2026": 73,
+    "firstPayingAdvertiser": "Velora Jewels"
+  },
+  "campaigns": [
+    {
+      "advertiser": "Velora Jewels",
+      "industry": "Jewellery",
+      "panels": 4,
+      "status": "Client approval pending for photographs and placement details"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does electric auto-rickshaw advertising cost in Mumbai with NovaRyd?",
+      "a": "NovaRyd’s introductory monthly rates per vehicle are {{price:interior-behind-driver}} for the interior panel behind the driver (80 × 40 cm), {{price:right-exterior}} for the right exterior panel (40 × 80 cm), {{price:left-exterior}} for the left exterior panel (40 × 80 cm), and {{price:rear-exterior}} for the rear exterior panel (70 × 90 cm). Listed rates include standard printing and installation and are subject to availability and final quotation."
+    },
+    {
+      "q": "Which areas of Mumbai does NovaRyd cover?",
+      "a": "NovaRyd currently operates across Bandra, Bandra Kurla Complex (BKC), Chembur, Kurla, and Ghatkopar. Advertisers can request specific operating areas within these locations, subject to operational feasibility and vehicle availability."
+    },
+    {
+      "q": "What is the minimum campaign duration and booking size?",
+      "a": "The minimum campaign duration is one month and the minimum booking is one advertising panel. Single-vehicle and multi-vehicle campaigns, custom packages, and advertising agency partnerships are available."
+    },
+    {
+      "q": "How does NovaRyd track and report on campaigns?",
+      "a": "NovaRyd offers GPS vehicle tracking, photographic proof of installation, and QR-code engagement tracking. GPS route heatmaps, geographic coverage reporting, and weekly photographic campaign reports are available on request."
+    },
+    {
+      "q": "Are the advertising panels visible at night?",
+      "a": "Yes. NovaRyd’s advertising panels are illuminated LED displays built for daytime and nighttime visibility."
+    },
+    {
+      "q": "How is NovaRyd different from regular auto-rickshaw stickers or static Mumbai billboards?",
+      "a": "NovaRyd does not sell standard vinyl auto stickers or rexine hoods. Each electric auto-rickshaw is equipped with backlit illuminated LED panels that function as moving billboards — offering day-and-night visibility, GPS tracking, and QR-code measurement as a flexible alternative to static billboards and hoardings in Mumbai."
+    },
+    {
+      "q": "Are the advertised prices all-inclusive?",
+      "a": "Listed introductory rates include standard advertisement printing and installation. They are introductory, expected to increase as the fleet and network grow, and subject to availability and final quotation."
+    }
+  ],
+  "social": {
+    "LinkedIn": "https://www.linkedin.com/company/novaryd",
+    "Instagram": "https://www.instagram.com/novaryd_/",
+    "X (Twitter)": "https://x.com/NovaRyd_",
+    "Facebook": "https://www.facebook.com/share/1BLsX41mnA/",
+    "iOS App Store": "https://apps.apple.com/in/app/novaryd/id6752864065",
+    "Google Play Store": "https://play.google.com/store/apps/details?id=com.novaryd.novaryd"
+  }
+}

@@ -8,6 +8,8 @@
     <link rel="canonical" href="https://novaryd.com/advertisers.html">
     <meta name="robots" content="index, follow">
 
+    <!-- GENERATED FILE: edit templates/advertisers.template.html or data/advertising.json, then run node scripts/build-ad-data.mjs -->
+
     <!-- Preconnect to Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +51,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
     <link rel="manifest" href="/assets/site.webmanifest">
 
-    <!-- Structured Data -->
+    <!-- Structured Data (generated from data/advertising.json) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -67,36 +69,76 @@
           },
           "url": "https://novaryd.com/",
           "logo": "https://novaryd.com/assets/NovaRyd_Logo.webp",
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "contactType": "sales",
-            "email": "ads@novaryd.com",
-            "telephone": "+91-70877-19201",
-            "areaServed": "IN",
-            "availableLanguage": ["en", "hi", "mr"]
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
           },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "ads@novaryd.com",
+              "telephone": "+917087719201",
+              "areaServed": "IN",
+              "availableLanguage": [
+                "en",
+                "hi",
+                "mr"
+              ]
+            },
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "support@novaryd.com",
+              "areaServed": "IN"
+            }
+          ],
           "sameAs": [
+            "https://share.google/iMhbfVpS2C9AJ4w0M",
             "https://www.linkedin.com/company/novaryd",
             "https://www.instagram.com/novaryd_/",
             "https://x.com/NovaRyd_",
-            "https://share.google/iMhbfVpS2C9AJ4w0M"
+            "https://www.facebook.com/share/1BLsX41mnA/",
+            "https://apps.apple.com/in/app/novaryd/id6752864065",
+            "https://play.google.com/store/apps/details?id=com.novaryd.novaryd"
           ]
         },
         {
           "@type": "Service",
           "name": "NovaRyd Electric Auto-Rickshaw Transit Advertising",
           "serviceType": "Mobile Out-of-Home (OOH) Transit Advertising",
-          "description": "Illuminated exterior and interior advertising panels on NovaRyd's 100% electric auto-rickshaw fleet in Mumbai (Bandra, BKC, Chembur, Kurla, Ghatkopar) with GPS vehicle tracking, route heatmaps on request, photographic proof of installation, and QR-code engagement tracking.",
+          "description": "Illuminated exterior and interior advertising panels on NovaRyd's 100% electric auto-rickshaw fleet in Mumbai, with GPS vehicle tracking, route heatmaps on request, photographic proof of installation, and QR-code engagement tracking.",
           "provider": {
             "@id": "https://novaryd.com/#organization"
           },
           "areaServed": [
-            { "@type": "City", "name": "Mumbai", "addressCountry": "IN" },
-            { "@type": "Place", "name": "Bandra, Mumbai" },
-            { "@type": "Place", "name": "Bandra Kurla Complex (BKC), Mumbai" },
-            { "@type": "Place", "name": "Chembur, Mumbai" },
-            { "@type": "Place", "name": "Kurla, Mumbai" },
-            { "@type": "Place", "name": "Ghatkopar, Mumbai" }
+            {
+              "@type": "City",
+              "name": "Mumbai",
+              "addressCountry": "IN"
+            },
+            {
+              "@type": "Place",
+              "name": "Bandra, Mumbai"
+            },
+            {
+              "@type": "Place",
+              "name": "Bandra Kurla Complex (BKC), Mumbai"
+            },
+            {
+              "@type": "Place",
+              "name": "Chembur, Mumbai"
+            },
+            {
+              "@type": "Place",
+              "name": "Kurla, Mumbai"
+            },
+            {
+              "@type": "Place",
+              "name": "Ghatkopar, Mumbai"
+            }
           ],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
@@ -104,8 +146,8 @@
             "itemListElement": [
               {
                 "@type": "Offer",
-                "name": "Right Exterior Panel (40 x 80 cm) - Introductory Rate",
-                "description": "Illuminated right-side exterior advertising panel on a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. Introductory monthly rate subject to availability and final quotation.",
+                "name": "Right exterior panel (40 x 80 cm) - Introductory Rate",
+                "description": "Right exterior panel on a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. These are introductory rates offered during NovaRyd's initial commercial advertising phase. They are expected to increase as the fleet and advertising network expand. Current rates are subject to availability and final quotation.",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
                   "price": 4500,
@@ -115,8 +157,8 @@
               },
               {
                 "@type": "Offer",
-                "name": "Left Exterior Panel (40 x 80 cm) - Introductory Rate",
-                "description": "Illuminated left-side exterior advertising panel on a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. Introductory monthly rate subject to availability and final quotation.",
+                "name": "Left exterior panel (40 x 80 cm) - Introductory Rate",
+                "description": "Left exterior panel on a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. These are introductory rates offered during NovaRyd's initial commercial advertising phase. They are expected to increase as the fleet and advertising network expand. Current rates are subject to availability and final quotation.",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
                   "price": 4500,
@@ -126,8 +168,8 @@
               },
               {
                 "@type": "Offer",
-                "name": "Rear Exterior Panel (70 x 90 cm) - Introductory Rate",
-                "description": "Illuminated rear exterior advertising panel on a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. Introductory monthly rate subject to availability and final quotation.",
+                "name": "Rear exterior panel (70 x 90 cm) - Introductory Rate",
+                "description": "Rear exterior panel on a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. These are introductory rates offered during NovaRyd's initial commercial advertising phase. They are expected to increase as the fleet and advertising network expand. Current rates are subject to availability and final quotation.",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
                   "price": 7000,
@@ -137,8 +179,8 @@
               },
               {
                 "@type": "Offer",
-                "name": "Interior Panel Behind Driver (80 x 40 cm) - Introductory Rate",
-                "description": "Interior advertising panel behind the driver inside a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. Introductory monthly rate subject to availability and final quotation.",
+                "name": "Interior panel behind driver (80 x 40 cm) - Introductory Rate",
+                "description": "Interior panel behind driver on a NovaRyd electric auto-rickshaw in Mumbai. Includes standard printing and installation. These are introductory rates offered during NovaRyd's initial commercial advertising phase. They are expected to increase as the fleet and advertising network expand. Current rates are subject to availability and final quotation.",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
                   "price": 1500,
@@ -157,15 +199,15 @@
               "name": "How much does electric auto-rickshaw advertising cost in Mumbai with NovaRyd?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "NovaRyd's introductory monthly rates per vehicle are ₹1,500 for the interior panel behind the driver (80 × 40 cm), ₹4,500 for the right or left exterior panel (40 × 80 cm), and ₹7,000 for the rear exterior panel (70 × 90 cm). All listed introductory prices include standard printing and installation and are subject to availability and final quotation."
+                "text": "NovaRyd’s introductory monthly rates per vehicle are ₹1,500 for the interior panel behind the driver (80 × 40 cm), ₹4,500 for the right exterior panel (40 × 80 cm), ₹4,500 for the left exterior panel (40 × 80 cm), and ₹7,000 for the rear exterior panel (70 × 90 cm). Listed rates include standard printing and installation and are subject to availability and final quotation."
               }
             },
             {
               "@type": "Question",
-              "name": "Which areas of Mumbai does NovaRyd cover for outdoor advertising?",
+              "name": "Which areas of Mumbai does NovaRyd cover?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "NovaRyd currently operates across Bandra, Bandra Kurla Complex (BKC), Chembur, Kurla, and Ghatkopar. Advertisers can request specific operating areas within these serviceable locations, subject to operational feasibility and vehicle availability."
+                "text": "NovaRyd currently operates across Bandra, Bandra Kurla Complex (BKC), Chembur, Kurla, and Ghatkopar. Advertisers can request specific operating areas within these locations, subject to operational feasibility and vehicle availability."
               }
             },
             {
@@ -173,23 +215,39 @@
               "name": "What is the minimum campaign duration and booking size?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The minimum campaign duration is one month, and the minimum booking is one advertising panel. Both single-vehicle and multi-vehicle campaigns, custom packages, and agency partnerships are available."
+                "text": "The minimum campaign duration is one month and the minimum booking is one advertising panel. Single-vehicle and multi-vehicle campaigns, custom packages, and advertising agency partnerships are available."
               }
             },
             {
               "@type": "Question",
-              "name": "How does NovaRyd track and report on outdoor advertising campaigns?",
+              "name": "How does NovaRyd track and report on campaigns?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "NovaRyd offers GPS vehicle tracking, photographic proof of installation, and QR-code engagement tracking as standard capabilities, with GPS route heatmaps, geographic coverage reporting, and weekly photographic campaign reports available upon request."
+                "text": "NovaRyd offers GPS vehicle tracking, photographic proof of installation, and QR-code engagement tracking. GPS route heatmaps, geographic coverage reporting, and weekly photographic campaign reports are available on request."
               }
             },
             {
               "@type": "Question",
-              "name": "Are NovaRyd's auto-rickshaw advertising panels visible at night?",
+              "name": "Are the advertising panels visible at night?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. NovaRyd uses illuminated advertising panels designed for both daytime and nighttime visibility across Mumbai's commuter corridors."
+                "text": "Yes. NovaRyd’s advertising panels are illuminated LED displays built for daytime and nighttime visibility."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is NovaRyd different from regular auto-rickshaw stickers or static Mumbai billboards?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "NovaRyd does not sell standard vinyl auto stickers or rexine hoods. Each electric auto-rickshaw is equipped with backlit illuminated LED panels that function as moving billboards — offering day-and-night visibility, GPS tracking, and QR-code measurement as a flexible alternative to static billboards and hoardings in Mumbai."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are the advertised prices all-inclusive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Listed introductory rates include standard advertisement printing and installation. They are introductory, expected to increase as the fleet and network grow, and subject to availability and final quotation."
               }
             }
           ]
@@ -249,13 +307,13 @@
             <div class="text-center mb-12">
                 <span class="inline-block bg-green-100 text-novaryd-dark-green text-sm font-semibold px-3 py-1 rounded-full mb-4">Mumbai Electric Auto-Rickshaw &amp; Transit OOH Advertising</span>
                 <h1 class="text-4xl md:text-5xl font-bold mb-4">Advertise With NovaRyd in Mumbai</h1>
-                <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto">Illuminated mobile outdoor advertising on NovaRyd's 100% electric auto-rickshaw fleet across Bandra, BKC, Chembur, Kurla, and Ghatkopar—with transparent introductory pricing, GPS tracking, and QR-code engagement reporting.</p>
+                <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto">Illuminated mobile outdoor advertising on NovaRyd's 100% electric auto-rickshaw fleet across Bandra, BKC, Chembur, Kurla, and Ghatkopar, with introductory pricing, GPS tracking, and QR-code engagement reporting.</p>
             </div>
 
             <!-- Advertising Formats & Introductory Pricing -->
             <section id="advertising-pricing" class="mb-14">
                 <h2 class="text-2xl md:text-3xl font-bold mb-2">Advertising Formats &amp; Introductory Pricing</h2>
-                <p class="text-slate-600 mb-6">Transparent introductory monthly rates offered during NovaRyd's initial commercial advertising phase. All listed prices include standard advertisement printing and installation.</p>
+                <p class="text-slate-600 mb-6">Introductory monthly rates per vehicle, including standard advertisement printing and installation.</p>
 
                 <div class="overflow-x-auto mb-6">
                     <table class="min-w-full bg-white border border-gray-200 rounded-lg">
@@ -270,32 +328,32 @@
                             <tr class="border-t border-gray-200">
                                 <td class="py-3 px-4 font-medium">Right exterior panel</td>
                                 <td class="py-3 px-4">40 &times; 80 cm</td>
-                                <td class="py-3 px-4 text-right font-semibold">&#8377;4,500</td>
+                                <td class="py-3 px-4 text-right font-semibold">₹4,500</td>
                             </tr>
                             <tr class="border-t border-gray-200 bg-gray-50">
                                 <td class="py-3 px-4 font-medium">Left exterior panel</td>
                                 <td class="py-3 px-4">40 &times; 80 cm</td>
-                                <td class="py-3 px-4 text-right font-semibold">&#8377;4,500</td>
+                                <td class="py-3 px-4 text-right font-semibold">₹4,500</td>
                             </tr>
                             <tr class="border-t border-gray-200">
                                 <td class="py-3 px-4 font-medium">Rear exterior panel</td>
                                 <td class="py-3 px-4">70 &times; 90 cm</td>
-                                <td class="py-3 px-4 text-right font-semibold">&#8377;7,000</td>
+                                <td class="py-3 px-4 text-right font-semibold">₹7,000</td>
                             </tr>
                             <tr class="border-t border-gray-200 bg-gray-50">
                                 <td class="py-3 px-4 font-medium">Interior panel behind driver</td>
                                 <td class="py-3 px-4">80 &times; 40 cm</td>
-                                <td class="py-3 px-4 text-right font-semibold">&#8377;1,500</td>
+                                <td class="py-3 px-4 text-right font-semibold">₹1,500</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
                 <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-900 mb-6">
-                    <strong>Introductory pricing notice:</strong> These are introductory rates offered during NovaRyd's initial commercial advertising phase and are expected to increase as the fleet and advertising network expand. Current rates are subject to availability and final quotation.
+                    <strong>Introductory pricing notice:</strong> These are introductory rates offered during NovaRyd's initial commercial advertising phase. They are expected to increase as the fleet and advertising network expand. Current rates are subject to availability and final quotation.
                 </div>
 
-                <div class="bg-neutral-100 p-6 rounded-lg">
+                <div class="bg-neutral-100 p-6 rounded-lg mb-6">
                     <h3 class="text-lg font-bold mb-3">Commercial Terms</h3>
                     <ul class="list-disc pl-6 space-y-1.5 text-slate-700">
                         <li>All listed prices include standard advertisement printing and installation.</li>
@@ -304,28 +362,37 @@
                         <li>Single-vehicle and multi-vehicle campaigns, custom packages, and advertising agency partnerships are available.</li>
                     </ul>
                 </div>
+
+                <div class="bg-white border border-gray-200 rounded-lg p-6">
+                    <h3 class="text-lg font-bold mb-3">Moving LED Billboards — Not Regular Auto Stickers</h3>
+                    <p class="text-sm text-slate-600 mb-3">Unlike traditional vinyl auto-rickshaw stickers or rexine hoods, NovaRyd vehicles are fitted with bright, backlit <strong>illuminated LED advertising panels</strong>. They function as moving billboards — offering a high-visibility, measurable alternative to static Mumbai hoardings at a fraction of traditional billboard costs.</p>
+                    <ul class="list-disc pl-6 space-y-1.5 text-slate-700">
+                        <li>Backlit illuminated LED panels engineered for strong daytime and nighttime visibility.</li>
+                        <li>Standard printing and installation included on every panel.</li>
+                        <li>100% electric fleet supporting sustainability and CSR positioning.</li>
+                        <li>GPS vehicle tracking, photographic proof of installation, and QR-code engagement tracking.</li>
+                        <li>Moving street-level exposure across multiple neighbourhoods throughout the day rather than a single stationary hoarding.</li>
+                    </ul>
+                </div>
             </section>
 
-            <!-- Vehicle Photos -->
-            <section id="vehicle-gallery" class="mb-14">
-                <h2 class="text-2xl md:text-3xl font-bold mb-6">Our Electric Advertising Fleet</h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Real Fleet Photography -->
+            <section id="fleet-photos" class="mb-14">
+                <h2 class="text-2xl md:text-3xl font-bold mb-2">Illuminated Panels in Action</h2>
+                <p class="text-slate-600 mb-6">Actual photographs of NovaRyd's illuminated electric auto-rickshaw advertising panels in Mumbai.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <figure class="bg-neutral-100 rounded-xl overflow-hidden border border-gray-200">
-                        <img src="/assets/AdLeft.webp" alt="NovaRyd electric auto-rickshaw displaying an exterior side advertising panel in Mumbai" class="w-full h-56 object-cover" loading="lazy">
-                        <figcaption class="p-3 text-sm text-slate-600">Side exterior advertising panel (40 &times; 80 cm) on a NovaRyd electric auto-rickshaw.</figcaption>
+                        <img src="/assets/novaryd-rear-panel-illuminated.jpg" alt="Illuminated rear exterior advertising panel (70 x 90 cm) on a NovaRyd electric auto-rickshaw at night in Mumbai with QR codes" class="w-full h-72 object-cover" loading="lazy">
+                        <figcaption class="p-4 text-sm text-slate-700"><strong>Rear exterior panel (70 &times; 90 cm):</strong> Backlit for high visibility in nighttime Mumbai traffic, with scannable QR codes.</figcaption>
                     </figure>
                     <figure class="bg-neutral-100 rounded-xl overflow-hidden border border-gray-200">
-                        <img src="/assets/AutoRickshaw_Image.webp" alt="NovaRyd zero-emission electric auto-rickshaw operating on Mumbai streets" class="w-full h-56 object-cover" loading="lazy">
-                        <figcaption class="p-3 text-sm text-slate-600">100% electric auto-rickshaw operating across Mumbai commuter corridors.</figcaption>
-                    </figure>
-                    <figure class="bg-neutral-100 rounded-xl overflow-hidden border border-gray-200">
-                        <img src="/assets/AutoRickshaw_Image2.webp" alt="NovaRyd electric auto-rickshaw fleet vehicle ready for mobile outdoor advertising" class="w-full h-56 object-cover" loading="lazy">
-                        <figcaption class="p-3 text-sm text-slate-600">Illuminated panels provide daytime and nighttime street-level visibility.</figcaption>
+                        <img src="/assets/novaryd-interior-panel-velora.jpg" alt="Illuminated interior advertising panel behind the driver (80 x 40 cm) inside a NovaRyd electric auto-rickshaw displaying a Velora Silver Jewels campaign" class="w-full h-72 object-cover" loading="lazy">
+                        <figcaption class="p-4 text-sm text-slate-700"><strong>Interior panel behind driver (80 &times; 40 cm):</strong> Illuminated in-cabin display featuring the Velora Silver Jewels campaign.</figcaption>
                     </figure>
                 </div>
             </section>
 
-            <!-- Geographic Coverage & Fleet Operational Reach -->
+            <!-- Mumbai Coverage & Fleet Operations -->
             <section id="coverage-and-fleet" class="mb-14">
                 <h2 class="text-2xl md:text-3xl font-bold mb-4">Mumbai Coverage &amp; Fleet Operations</h2>
                 <p class="text-slate-600 mb-4">NovaRyd provides street-level advertising exposure across residential neighbourhoods, commercial districts, retail destinations, and commuter corridors in:</p>
@@ -336,7 +403,7 @@
                     <span class="bg-green-100 text-novaryd-dark-green font-medium px-3 py-1 rounded-full text-sm">Kurla</span>
                     <span class="bg-green-100 text-novaryd-dark-green font-medium px-3 py-1 rounded-full text-sm">Ghatkopar</span>
                 </div>
-                <p class="text-sm text-slate-600 mb-6">Advertisers can request specific operating areas within NovaRyd's serviceable locations, subject to operational feasibility and vehicle availability.</p>
+                <p class="text-sm text-slate-600 mb-6">Advertisers can request specific operating areas within these locations, subject to operational feasibility and vehicle availability.</p>
 
                 <h3 class="text-xl font-bold mb-3">Fleet &amp; Operational Coverage (as of December 2026)</h3>
                 <div class="overflow-x-auto mb-3">
@@ -360,13 +427,13 @@
                         </tbody>
                     </table>
                 </div>
-                <p class="text-xs text-slate-500">Monthly distance estimates are calculated using a 30-day operating month. Vehicle kilometres are presented as an operational coverage metric, not as a direct measure of advertising impressions.</p>
+                <p class="text-xs text-slate-500">Monthly distance estimates use a 30-day operating month. Vehicle kilometres are an operational coverage metric, not a measure of advertising impressions.</p>
             </section>
 
             <!-- Measurement & Reporting -->
             <section id="measurement-reporting" class="mb-14">
                 <h2 class="text-2xl md:text-3xl font-bold mb-4">Campaign Measurement &amp; Reporting</h2>
-                <p class="text-slate-600 mb-6">Unlike static billboards with no visibility into campaign delivery, NovaRyd provides verifiable operational and engagement reporting.</p>
+                <p class="text-slate-600 mb-6">Every campaign can be tracked and documented, from installation proof to route coverage.</p>
                 <div class="overflow-x-auto">
                     <table class="min-w-full bg-white border border-gray-200 rounded-lg">
                         <thead>
@@ -388,7 +455,7 @@
                 </div>
             </section>
 
-            <!-- Commercial Campaign Case Study & Pilot Milestones -->
+            <!-- Commercial Campaign & Pilot Milestones -->
             <section id="commercial-campaign" class="mb-14 grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div class="bg-neutral-100 p-6 rounded-xl border border-gray-200">
                     <span class="text-xs font-semibold uppercase tracking-wide text-novaryd-dark-green">Commercial Campaign</span>
@@ -398,7 +465,7 @@
                         <div class="flex justify-between"><dt class="font-semibold">Campaign size:</dt><dd>4 advertising panels</dd></div>
                         <div class="flex justify-between"><dt class="font-semibold">Platform:</dt><dd>NovaRyd electric auto-rickshaw network</dd></div>
                     </dl>
-                    <p class="text-sm text-slate-600">Velora Jewels is NovaRyd's first paying advertising client, demonstrating initial commercial demand for our illuminated mobile outdoor advertising offering in Mumbai.</p>
+                    <p class="text-sm text-slate-600">Velora Jewels is NovaRyd's first paying advertising client, demonstrating initial commercial demand for illuminated mobile outdoor advertising in Mumbai.</p>
                 </div>
 
                 <div class="bg-neutral-100 p-6 rounded-xl border border-gray-200">
@@ -411,7 +478,7 @@
                         <li><strong>73%</strong> monthly ride growth (August–October 2026)</li>
                         <li>First paying advertising client secured (Velora Jewels)</li>
                     </ul>
-                    <p class="text-xs text-slate-500">Figures above represent previously recorded historical pilot milestones and are not live statistics.</p>
+                    <p class="text-xs text-slate-500">Figures above are historical pilot milestones, not live statistics.</p>
                 </div>
             </section>
 
@@ -421,10 +488,10 @@
                 <ul class="list-disc pl-6 space-y-2 text-slate-700">
                     <li>100% electric advertising vehicle fleet supporting sustainable brand positioning</li>
                     <li>Illuminated advertising panels for daytime and nighttime visibility</li>
-                    <li>Approximately 160 km of daily travel per vehicle across key Mumbai micro-markets</li>
-                    <li>Transparent introductory pricing starting at &#8377;1,500/panel/month (rear exterior from &#8377;7,000/month), including standard printing and installation</li>
-                    <li>GPS-supported geographic reporting, QR-code engagement tracking, and weekly photographic proof upon request</li>
-                    <li>Flexible 1-month minimum campaigns from a single panel up to multi-vehicle packages</li>
+                    <li>Approximately 160 km of daily travel per vehicle across Mumbai's micro-markets</li>
+                    <li>Introductory pricing from ₹1,500/panel/month (rear exterior from ₹7,000/month), including standard printing and installation</li>
+                    <li>GPS-supported geographic reporting, QR-code engagement tracking, and weekly photographic reports on request</li>
+                    <li>Flexible 1-month minimum campaigns, from a single panel up to multi-vehicle packages</li>
                 </ul>
             </section>
 
@@ -443,7 +510,7 @@
                 <div class="space-y-4">
                     <details class="bg-neutral-100 rounded-lg p-5">
                         <summary class="font-semibold cursor-pointer">How much does electric auto-rickshaw advertising cost in Mumbai with NovaRyd?</summary>
-                        <p class="mt-3 text-slate-600">NovaRyd's introductory monthly rates per vehicle are &#8377;1,500 for the interior panel behind the driver (80 &times; 40 cm), &#8377;4,500 for the right or left exterior panel (40 &times; 80 cm), and &#8377;7,000 for the rear exterior panel (70 &times; 90 cm). All listed introductory rates include standard printing and installation and are subject to availability and final quotation.</p>
+                        <p class="mt-3 text-slate-600">NovaRyd’s introductory monthly rates per vehicle are ₹1,500 for the interior panel behind the driver (80 × 40 cm), ₹4,500 for the right exterior panel (40 × 80 cm), ₹4,500 for the left exterior panel (40 × 80 cm), and ₹7,000 for the rear exterior panel (70 × 90 cm). Listed rates include standard printing and installation and are subject to availability and final quotation.</p>
                     </details>
                     <details class="bg-neutral-100 rounded-lg p-5">
                         <summary class="font-semibold cursor-pointer">Which areas of Mumbai does NovaRyd cover?</summary>
@@ -451,15 +518,23 @@
                     </details>
                     <details class="bg-neutral-100 rounded-lg p-5">
                         <summary class="font-semibold cursor-pointer">What is the minimum campaign duration and booking size?</summary>
-                        <p class="mt-3 text-slate-600">The minimum campaign duration is one month and the minimum booking is one advertising panel. Single-vehicle, multi-vehicle, custom packages, and advertising agency partnerships are available.</p>
+                        <p class="mt-3 text-slate-600">The minimum campaign duration is one month and the minimum booking is one advertising panel. Single-vehicle and multi-vehicle campaigns, custom packages, and advertising agency partnerships are available.</p>
                     </details>
                     <details class="bg-neutral-100 rounded-lg p-5">
                         <summary class="font-semibold cursor-pointer">How does NovaRyd track and report on campaigns?</summary>
-                        <p class="mt-3 text-slate-600">We provide GPS vehicle tracking, photographic proof of installation, and QR-code engagement tracking, with GPS route heatmaps, geographic coverage reporting, and weekly photographic campaign reports available upon request.</p>
+                        <p class="mt-3 text-slate-600">NovaRyd offers GPS vehicle tracking, photographic proof of installation, and QR-code engagement tracking. GPS route heatmaps, geographic coverage reporting, and weekly photographic campaign reports are available on request.</p>
                     </details>
                     <details class="bg-neutral-100 rounded-lg p-5">
                         <summary class="font-semibold cursor-pointer">Are the advertising panels visible at night?</summary>
-                        <p class="mt-3 text-slate-600">Yes. NovaRyd uses illuminated advertising panels designed for both daytime and nighttime visibility.</p>
+                        <p class="mt-3 text-slate-600">Yes. NovaRyd’s advertising panels are illuminated LED displays built for daytime and nighttime visibility.</p>
+                    </details>
+                    <details class="bg-neutral-100 rounded-lg p-5">
+                        <summary class="font-semibold cursor-pointer">How is NovaRyd different from regular auto-rickshaw stickers or static Mumbai billboards?</summary>
+                        <p class="mt-3 text-slate-600">NovaRyd does not sell standard vinyl auto stickers or rexine hoods. Each electric auto-rickshaw is equipped with backlit illuminated LED panels that function as moving billboards — offering day-and-night visibility, GPS tracking, and QR-code measurement as a flexible alternative to static billboards and hoardings in Mumbai.</p>
+                    </details>
+                    <details class="bg-neutral-100 rounded-lg p-5">
+                        <summary class="font-semibold cursor-pointer">Are the advertised prices all-inclusive?</summary>
+                        <p class="mt-3 text-slate-600">Listed introductory rates include standard advertisement printing and installation. They are introductory, expected to increase as the fleet and network grow, and subject to availability and final quotation.</p>
                     </details>
                 </div>
             </section>
@@ -521,7 +596,7 @@
 
             <div class="flex flex-col items-center md:items-end">
                 <div class="flex space-x-6 mb-4">
-                    <a href="https://x.com/NovaRyd_" target="_blank" rel="noopener noreferrer" class="text-gray-200 hover:text-white transition duration-300" aria-label="Twitter">
+                    <a href="https://x.com/NovaRyd_" target="_blank" rel="noopener noreferrer" class="text-gray-200 hover:text-white transition duration-300" aria-label="X (Twitter)">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H14.48l-5.207-6.805-5.958 6.805H0l7.733-8.84L0.743 2.25H9.52l4.713 6.247 4.011-6.247zM16.986 19.345h1.833L7.13 4.763H5.153l11.833 14.582z"></path></svg>
                     </a>
                     <a href="https://www.linkedin.com/company/novaryd" target="_blank" rel="noopener noreferrer" class="text-gray-200 hover:text-white transition duration-300" aria-label="LinkedIn">
