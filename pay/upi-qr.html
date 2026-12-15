@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>NovaRyd UPI</title>
+<!--
+  NovaRyd walk-up rides: UPI QR shown to the passenger on the driver's phone.
+  The driver app opens this page in a WebView. Cashfree Elements (upiQr) draws
+  the QR; it only runs on a domain approved in Cashfree (novaryd.com is).
+
+  The app passes the Cashfree payment session and SDK mode in the URL fragment
+  (#s=...&m=production|sandbox). Browsers never send the fragment to a server,
+  so the session does not reach GitHub Pages or any log. Payment is confirmed
+  only by the NovaRyd backend (Cashfree webhook / Get Order); this page's
+  messages to the app are hints to check sooner.
+
+  Errors are reported (code/type/message only, never the session) to the
+  NovaRyd API so a failing QR can be diagnosed.
+-->
+<style>
+html,body{margin:0;padding:0;background:#fff;font-family:-apple-system,Roboto,sans-serif}
+#wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh}
+#qr{min-width:240px;min-height:240px;display:flex;align-items:center;justify-content:center}
+#msg{color:#666;font-size:14px;margin-top:8px;text-align:center}
+</style>
+<script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+</head>
+<body>
+<div id="wrap"><div id="qr"></div><div id="msg">Loading QR…</div></div>
+<script>
+(function () {
+  var REPORT_URL = {
+    production: "https://gslj3w4g9d.execute-api.ap-south-1.amazonaws.com/prod/walkup/upi-qr-log",
+    sandbox: "https://17u5f28xe4.execute-api.ap-south-1.amazonaws.com/dev/walkup/upi-qr-log"
+  };
+  var sent = {};
+  function post(type, code) {
+    if (type !== "error" && sent[type]) return;
+    sent[type] = true;
+    var msg = JSON.stringify({ type: type, code: code || "" });
+    if (window.NovaRydUPI && window.NovaRydUPI.postMessage) window.NovaRydUPI.postMessage(msg);
+  }
+  var params = new URLSearchParams(location.hash.slice(1));
+  var session = params.get("s");
+  var mode = params.get("m") === "production" ? "production" : "sandbox";
+  function report(stage, code, type, message) {
+    try {
+      var body = JSON.stringify({ stage: stage, code: String(code || ""), type: String(type || ""),
+        message: String(message || "").slice(0, 200), mode: mode, ua: navigator.userAgent.slice(0, 120) });
+      if (navigator.sendBeacon) navigator.sendBeacon(REPORT_URL[mode], body);
+      else fetch(REPORT_URL[mode], { method: "POST", body: body, mode: "no-cors", keepalive: true });
+    } catch (e) {}
+  }
+  function fail(code, stage, type, message) {
+    document.getElementById("msg").textContent = "";
+    report(stage || "page", code, type, message);
+    post("error", String(code || "unknown").slice(0, 64));
+  }
+  function errParts(e) {
+    e = e || {};
+    var x = e.error || e;
+    return { code: x.code || "", type: x.type || "", message: x.message || "" };
+  }
+  if (/[?&]done=1/.test(location.search)) { post("paid"); return; }
+  if (!session) { fail("no_session", "page"); return; }
+  if (typeof window.Cashfree !== "function") { fail("sdk_not_loaded", "page"); return; }
+
+  var timer = setTimeout(function () { fail("timeout", "timeout"); }, 20000);
+  try {
+    var cashfree = window.Cashfree({ mode: mode });
+    var upiQr = cashfree.create("upiQr", { values: { size: "240px" } });
+    upiQr.on("loaderror", function (e) {
+      clearTimeout(timer);
+      var p = errParts(e);
+      fail(p.code || "loaderror", "loaderror", p.type, p.message);
+    });
+    upiQr.on("ready", function () {
+      clearTimeout(timer);
+      document.getElementById("msg").textContent = "";
+      post("ready");
+      cashfree.pay({
+        paymentMethod: upiQr,
+        paymentSessionId: session,
+        redirect: "if_required",
+        redirectTarget: "_self",
+        returnUrl: location.origin + location.pathname + "?done=1"
+      }).then(function (result) {
+        if (!result) return;
+        if (result.error) {
+          var p = errParts(result);
+          fail(p.code || p.type || "pay_error", "pay", p.type, p.message);
+          return;
+        }
+        if (result.paymentDetails || result.paymentMessage) post("paid");
+      }).catch(function (e) { fail("pay_exception", "pay", "", e && e.message); });
+    });
+    upiQr.mount("#qr");
+  } catch (e) {
+    clearTimeout(timer);
+    fail("init_exception", "init", "", e && e.message);
+  }
+})();
+</script>
+</body>
+</html>
